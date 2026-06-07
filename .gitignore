@@ -1,0 +1,6 @@
+# Kernel trees + modules_prepare output are referenced via gitignored symlinks/
+# build dirs; the headers themselves are published as release assets, not committed.
+/kernels/
+/build/
+*.tar.zst
+SHA256SUMS
